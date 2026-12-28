@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "Sobre mí",
+    "skills": "Tecnologías",
+    "projects": "Proyectos",
+    "contact": "Contacto",
+    "language": "Idioma"
+  },
+  "hero": {
+    "role": "Desarrollador Backend",
+    "tagline": "Diseño APIs y modelos de datos, y puedo llevar un producto de punta a punta: del servidor a la interfaz web o móvil.",
+    "projects": "Ver proyectos",
+    "cv": "Descargar CV"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "p1": "Soy estudiante de desarrollo de software en UADE (2023–2026) y antes me formé como técnico en electrónica en la ET N.º 1 Ing. Otto Krause. Vivo en Buenos Aires.",
+    "p2": "Trabajo en Micropack Latam Americas mientras estudio. Empecé a programar en la universidad y hoy es mi trabajo y lo que más me apasiona."
+  },
+  "skills": {
+    "title": "Tecnologías",
+    "backend": "Backend",
+    "databases": "Bases de datos",
+    "frontend": "Frontend y móvil",
+    "tools": "Herramientas"
+  },
+  "projects": {
+    "title": "Proyectos",
+    "problem": "El problema",
+    "highlights": "Qué incluye",
+    "architecture": "Arquitectura",
+    "code": "Ver código en GitHub",
+    "team": "Proyecto en equipo",
+    "solo": "Proyecto individual",
+    "auctions": {
+      "summary": "Plataforma de subastas en vivo con app móvil y API propia.",
+      "problem": "Permitir que varias personas participen de una subasta a la vez y vean las pujas en tiempo real.",
+      "h": [
+        "Sala de subasta en vivo con WebSocket",
+        "Registro de usuarios con contraseñas hasheadas (bcrypt) y avisos por email",
+        "Medios de pago: tarjeta, cuenta bancaria y cheque certificado",
+        "API documentada con Swagger y colecciones para probarla"
+      ]
+    },
+    "nautic": {
+      "summary": "Recomienda qué deporte náutico practicar según el lugar y las condiciones del día.",
+      "problem": "Saber si las condiciones de un lugar son buenas para un deporte obliga a consultar varias fuentes e interpretarlas.",
+      "h": [
+        "Puntaje de 0 a 100 por deporte, lugar y fecha a partir de variables meteorológicas",
+        "Integración con APIs externas de clima y mareas",
+        "Mapa interactivo de spots",
+        "Paneles de administración y de negocios"
+      ]
+    },
+    "credit": {
+      "summary": "Pipeline de datos de riesgo crediticio, desde la generación hasta el dashboard.",
+      "problem": "Analizar el riesgo de una cartera requiere datos validados y procesos que se puedan repetir.",
+      "h": [
+        "Datos sintéticos con un modelo logístico de probabilidad de default",
+        "Tabla particionada y clusterizada en BigQuery",
+        "11 validaciones de calidad que frenan el pipeline si fallan",
+        "DAG de Airflow con 4 tareas y dashboard en Looker Studio"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contacto",
+    "text": "¿Buscás sumar a alguien a tu equipo? Escribime.",
+    "email": "Email"
+  },
+  "footer": {
+    "built": "Hecho con React y Vite."
+  }
+}

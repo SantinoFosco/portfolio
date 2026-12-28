@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "about": "About",
+    "skills": "Tech stack",
+    "projects": "Projects",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "hero": {
+    "role": "Backend Developer",
+    "tagline": "I design APIs and data models, and I can take a product end to end: from the server to the web or mobile interface.",
+    "projects": "See projects",
+    "cv": "Download résumé"
+  },
+  "about": {
+    "title": "About me",
+    "p1": "I am a software development student at UADE (2023–2026), with a previous background as an electronics technician from ET N.º 1 Ing. Otto Krause. I live in Buenos Aires.",
+    "p2": "I work at Micropack Latam Americas while I study. I started programming at university, and today it is both my job and my biggest passion."
+  },
+  "skills": {
+    "title": "Tech stack",
+    "backend": "Backend",
+    "databases": "Databases",
+    "frontend": "Frontend and mobile",
+    "tools": "Tools"
+  },
+  "projects": {
+    "title": "Projects",
+    "problem": "The problem",
+    "highlights": "What it includes",
+    "architecture": "Architecture",
+    "code": "View code on GitHub",
+    "team": "Team project",
+    "solo": "Solo project",
+    "auctions": {
+      "summary": "Live auction platform with a mobile app and its own API.",
+      "problem": "Let several people take part in the same auction and see bids in real time.",
+      "h": [
+        "Live auction room over WebSocket",
+        "User sign-up with hashed passwords (bcrypt) and email notifications",
+        "Payment methods: card, bank account and certified check",
+        "API documented with Swagger, with request collections for testing"
+      ]
+    },
+    "nautic": {
+      "summary": "Recommends which water sport to practice based on the spot and the day's conditions.",
+      "problem": "Knowing whether a spot is good for a sport means checking and interpreting several sources.",
+      "h": [
+        "0–100 score per sport, spot and date based on weather variables",
+        "Integration with external weather and tide APIs",
+        "Interactive map of spots",
+        "Admin and business owner dashboards"
+      ]
+    },
+    "credit": {
+      "summary": "Credit risk data pipeline, from data generation to dashboard.",
+      "problem": "Analyzing portfolio risk requires validated data and repeatable processes.",
+      "h": [
+        "Synthetic data with a logistic default-probability model",
+        "Partitioned and clustered table in BigQuery",
+        "11 data quality checks that stop the pipeline on failure",
+        "4-task Airflow DAG and a Looker Studio dashboard"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Looking to add someone to your team? Get in touch.",
+    "email": "Email"
+  },
+  "footer": {
+    "built": "Built with React and Vite."
+  }
+}
