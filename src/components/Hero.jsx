@@ -21,8 +21,6 @@ export default function Hero() {
 
       <figure className="portrait">
         <img src="/my-photo.webp" alt={profile.name} width="800" height="923" />
-        <span className="chip chip-top">Python · FastAPI</span>
-        <span className="chip chip-bottom">Java · Spring Boot</span>
       </figure>
     </section>
   )

@@ -65,11 +65,7 @@ body {
 .gradient-text { width: fit-content; background: linear-gradient(90deg, var(--accent), var(--accent-2)); background-clip: text; -webkit-background-clip: text; color: transparent; }
 
 .portrait { position: relative; margin: 0; width: 100%; max-width: 330px; justify-self: center; animation: rise 0.7s 0.15s ease-out both; }
-.portrait::before { content: ''; position: absolute; inset: 0; translate: 14px 14px; border-radius: 180px 180px 20px 20px; background: linear-gradient(150deg, var(--accent), var(--accent-2)); opacity: 0.55; }
-.portrait img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 180px 180px 20px 20px; border: 1px solid var(--border); }
-.chip { position: absolute; padding: 0.35rem 0.8rem; border: 1px solid var(--border); border-radius: 10px; background: rgb(19 28 49 / 0.92); box-shadow: 0 8px 24px rgb(0 0 0 / 0.35); font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; white-space: nowrap; animation: float 5s ease-in-out infinite; }
-.chip-top { top: 58%; left: -1.5rem; }
-.chip-bottom { bottom: 8%; right: -1rem; animation-delay: -2.5s; }
+.portrait img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--border); }
 
 .button { transition: translate 0.2s, border-color 0.2s; }
 .button:hover { translate: 0 -2px; }
@@ -99,17 +95,14 @@ body {
 .progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transform-origin: left; }
 
 @keyframes rise { from { opacity: 0; translate: 0 18px; } }
-@keyframes float { 50% { translate: 0 -8px; } }
 
 @media (max-width: 720px) {
   .hero { grid-template-columns: 1fr; }
   .hero { padding-block: 2.5rem; }
   .portrait { order: -1; max-width: 250px; }
-  .chip-top { left: -0.75rem; }
-  .chip-bottom { right: -0.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero-text, .portrait, .chip { animation: none; }
+  .hero-text, .portrait { animation: none; }
   .button { transition: none; }
 }
