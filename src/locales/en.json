@@ -15,25 +15,68 @@
   },
   "about": {
     "title": "About me",
-    "p1": "I am a software development student at UADE (2023–2026), with a previous background as an electronics technician from ET N.º 1 Ing. Otto Krause. I live in Buenos Aires.",
-    "p2": "I work at Micropack Latam Americas while I study. I started programming at university, and today it is both my job and my biggest passion.",
+    "p1": "I am a Software Development Technician, a graduate of UADE. Before that I trained as an electronics technician at ET N.º 1 Ing. Otto Krause, where I started programming with Arduino. I live in Buenos Aires.",
+    "p2": "I currently work as a machine operator in manufacturing at Micropack Latam Americas, and I am looking to move professionally into software development, which is what I am most passionate about.",
     "timeline": [
       {
-        "period": "2025 – Present",
-        "title": "Job",
-        "place": "Micropack Latam Americas"
-      },
-      {
-        "period": "2023 – 2026",
-        "title": "Software Development",
-        "place": "UADE"
-      },
-      {
+        "type": "study",
         "period": "2016 – 2021",
         "title": "Electronics technician",
-        "place": "ET N.º 1 Otto Krause"
+        "place": "ET N.º 1 Ing. Otto Krause",
+        "details": [
+          "Technical high school",
+          "First programs with Arduino"
+        ]
+      },
+      {
+        "type": "work",
+        "period": "2022",
+        "title": "Sales assistant",
+        "place": "Daniel Hetcher",
+        "details": [
+          "Retail sales",
+          "Customer service",
+          "Stock control"
+        ]
+      },
+      {
+        "type": "study",
+        "period": "2023 – 2026",
+        "title": "Software Development Technician degree",
+        "place": "UADE",
+        "details": [
+          "Degree completed",
+          "Continued my path in programming"
+        ]
+      },
+      {
+        "type": "work",
+        "period": "2023 – 2024",
+        "title": "Sales assistant",
+        "place": "Sea Quest",
+        "details": [
+          "Sales and customer service",
+          "Stock control",
+          "Cash handling"
+        ]
+      },
+      {
+        "type": "work",
+        "period": "2025 – Present",
+        "title": "Machine operator",
+        "place": "Micropack Latam Americas",
+        "details": [
+          "Printing and cutting of display stands",
+          "Specialized machinery",
+          "Materials and stock control"
+        ]
       }
-    ]
+    ],
+    "timelineTitle": "My journey",
+    "types": {
+      "study": "Education",
+      "work": "Work"
+    }
   },
   "skills": {
     "title": "Tech stack",

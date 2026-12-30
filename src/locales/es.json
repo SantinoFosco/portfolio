@@ -15,25 +15,68 @@
   },
   "about": {
     "title": "Sobre mí",
-    "p1": "Soy estudiante de desarrollo de software en UADE (2023–2026) y antes me formé como técnico en electrónica en la ET N.º 1 Ing. Otto Krause. Vivo en Buenos Aires.",
-    "p2": "Trabajo en Micropack Latam Americas mientras estudio. Empecé a programar en la universidad y hoy es mi trabajo y lo que más me apasiona.",
+    "p1": "Soy Técnico en Desarrollo de Software, egresado de UADE. Antes me formé como técnico electrónico en la ET N.º 1 Ing. Otto Krause, donde empecé a programar con Arduino. Vivo en Buenos Aires.",
+    "p2": "Hoy trabajo como maquinista en el área de manufactura de Micropack Latam Americas y busco dar el paso profesional al desarrollo de software, que es lo que más me apasiona.",
     "timeline": [
       {
-        "period": "2025 – Actualidad",
-        "title": "Trabajo",
-        "place": "Micropack Latam Americas"
-      },
-      {
-        "period": "2023 – 2026",
-        "title": "Desarrollo de Software",
-        "place": "UADE"
-      },
-      {
+        "type": "study",
         "period": "2016 – 2021",
         "title": "Técnico electrónico",
-        "place": "ET N.º 1 Otto Krause"
+        "place": "ET N.º 1 Ing. Otto Krause",
+        "details": [
+          "Secundario técnico",
+          "Primeros programas con Arduino"
+        ]
+      },
+      {
+        "type": "work",
+        "period": "2022",
+        "title": "Vendedor",
+        "place": "Daniel Hetcher",
+        "details": [
+          "Venta al público",
+          "Atención al cliente",
+          "Control de stock"
+        ]
+      },
+      {
+        "type": "study",
+        "period": "2023 – 2026",
+        "title": "Tecnicatura en Desarrollo de Software",
+        "place": "UADE",
+        "details": [
+          "Carrera finalizada",
+          "Continuación del camino en programación"
+        ]
+      },
+      {
+        "type": "work",
+        "period": "2023 – 2024",
+        "title": "Vendedor",
+        "place": "Sea Quest",
+        "details": [
+          "Venta y atención al cliente",
+          "Control de stock",
+          "Manejo de caja"
+        ]
+      },
+      {
+        "type": "work",
+        "period": "2025 – Actualidad",
+        "title": "Maquinista",
+        "place": "Micropack Latam Americas",
+        "details": [
+          "Impresión y corte de exhibidores",
+          "Maquinaria especializada",
+          "Materiales y control de stock"
+        ]
       }
-    ]
+    ],
+    "timelineTitle": "Mi recorrido",
+    "types": {
+      "study": "Estudios",
+      "work": "Trabajo"
+    }
   },
   "skills": {
     "title": "Tecnologías",

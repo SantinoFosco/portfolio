@@ -74,19 +74,35 @@ body {
 .button { transition: translate 0.2s, border-color 0.2s; }
 .button:hover { translate: 0 -2px; }
 
-.about-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2.5rem; }
+/* ---------- Línea de tiempo ---------- */
+.timeline-title { margin: 2rem 0 1rem; font-size: 1.15rem; color: var(--text); }
 .timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--border); }
-.timeline li { position: relative; display: flex; flex-direction: column; padding: 0 0 1.25rem 1.25rem; }
-.timeline li:last-child { padding-bottom: 0; }
-.timeline li::before { content: ''; position: absolute; left: -7px; top: 0.4rem; width: 12px; height: 12px; border-radius: 50%; background: linear-gradient(150deg, var(--accent), var(--accent-2)); }
-.period { color: var(--accent); font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; }
-.place { color: var(--muted); font-size: 0.9rem; }
+.timeline li.step { position: relative; padding: 0 0 1.5rem 1.25rem; }
+.step::before { content: ''; position: absolute; left: -7px; top: 0.4rem; width: 12px; height: 12px; border-radius: 50%; background: var(--dot); box-shadow: 0 0 0 4px var(--bg); }
+.step { --dot: var(--accent); }
+.step.work { --dot: var(--accent-2); }
+.step-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--dot); border-radius: 12px; padding: 1rem 1.15rem; height: 100%; }
+.step-card ul { margin: 0.75rem 0 0; padding-left: 1.1rem; color: var(--muted); font-size: 0.9rem; }
+.period { display: block; color: var(--dot); font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; }
+.type { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+.step-card h4 { margin: 0.25rem 0 0; font-size: 1rem; color: var(--text); }
+.place { display: block; color: var(--muted); font-size: 0.9rem; }
+
+/* Modo horizontal: la sección queda fija y el scroll vertical desplaza las tarjetas */
+.horizontal .timeline-sticky { position: sticky; top: 4rem; overflow: hidden; padding-block: 0.5rem 1.5rem; }
+.horizontal .timeline { display: flex; align-items: stretch; gap: 1.25rem; border: 0; width: max-content; will-change: transform; }
+.horizontal .timeline li.step { flex: 0 0 290px; padding: 2rem 0 0; }
+.horizontal .step::before { left: 0; top: 0; }
+.horizontal .step::after { content: ''; position: absolute; top: 5px; left: 16px; right: -1.25rem; height: 2px; background: var(--border); }
+.horizontal .step:last-child::after { display: none; }
+.progress { height: 3px; margin-top: 1.5rem; background: var(--border); border-radius: 3px; overflow: hidden; }
+.progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transform-origin: left; }
 
 @keyframes rise { from { opacity: 0; translate: 0 18px; } }
 @keyframes float { 50% { translate: 0 -8px; } }
 
 @media (max-width: 720px) {
-  .hero, .about-grid { grid-template-columns: 1fr; }
+  .hero { grid-template-columns: 1fr; }
   .hero { padding-block: 2.5rem; }
   .portrait { order: -1; max-width: 250px; }
   .chip-top { left: -0.75rem; }
