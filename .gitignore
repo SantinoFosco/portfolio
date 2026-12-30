@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# foto original (la web usa my-photo.webp)
+public/my-photo.png

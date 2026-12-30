@@ -10,12 +10,30 @@
     "role": "Backend Developer",
     "tagline": "I design APIs and data models, and I can take a product end to end: from the server to the web or mobile interface.",
     "projects": "See projects",
-    "cv": "Download résumé"
+    "cv": "Download résumé",
+    "greeting": "Hi, I'm"
   },
   "about": {
     "title": "About me",
     "p1": "I am a software development student at UADE (2023–2026), with a previous background as an electronics technician from ET N.º 1 Ing. Otto Krause. I live in Buenos Aires.",
-    "p2": "I work at Micropack Latam Americas while I study. I started programming at university, and today it is both my job and my biggest passion."
+    "p2": "I work at Micropack Latam Americas while I study. I started programming at university, and today it is both my job and my biggest passion.",
+    "timeline": [
+      {
+        "period": "2025 – Present",
+        "title": "Job",
+        "place": "Micropack Latam Americas"
+      },
+      {
+        "period": "2023 – 2026",
+        "title": "Software Development",
+        "place": "UADE"
+      },
+      {
+        "period": "2016 – 2021",
+        "title": "Electronics technician",
+        "place": "ET N.º 1 Otto Krause"
+      }
+    ]
   },
   "skills": {
     "title": "Tech stack",
